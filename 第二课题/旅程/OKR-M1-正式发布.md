@@ -1,7 +1,8 @@
 ---
 description: 跟踪 LessLive 完成模拟验收、核心主张设计与官方内容准备
 created: 2026-10-25 星期日 07:51
-modified: 2026-11-25 星期三 21:25
+modified: 2026-11-28 星期六 17:55
+milestone:
 tags: [example]
 kanban-plugin: board
 sticker: lucide//align-start-horizontal

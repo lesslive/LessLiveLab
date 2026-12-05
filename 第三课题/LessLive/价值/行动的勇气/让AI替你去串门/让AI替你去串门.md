@@ -1,8 +1,9 @@
 ---
 description:
 created: 2026-11-25 星期三 11:53
-modified: 2026-11-25 星期三 15:35
-tags: [example]
+modified: 2026-12-02 星期三 08:05
+tags: ["model"]
+published: false
 ---
 
 > [!info] 社区文化

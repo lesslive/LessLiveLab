@@ -7,12 +7,10 @@
 Thumbs.db
 .trash
 .obsidian
+Vault.md 
 
 系统服务/插件/*
 !/系统服务/插件/插件.md
 
 系统服务/日记/*
 !/系统服务/日记/日记.md
-
-AI-Note.md
-Vault.md 

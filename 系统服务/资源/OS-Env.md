@@ -1,30 +1,15 @@
 ---
 description: 用户端本地环境检测与部署
 created: 2025-04-27 星期日 20:47
-modified: 2026-11-27 星期五 17:17
+modified: 2026-12-05 星期六 09:56
 tags: []
+published: false
 aliases: []
 ---
 
 
 # 基础环境
  通过终端进入仓库文件夹，执行对应命令，它们会检查你的本机环境，发现缺失时，输入 `y` 表示同意，它会自动安装，否则退出，你可以手动安装。
-
-### MacOS
-
-```shell
-bash "系统服务/工具/macOS-check-env.sh"
-```
-
-### Windows
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File ".\系统服务\工具\Windows-check-env.ps1"
-```
-
-出现“基础环境准备完成”后，继续安装你选择的 Agent CLI 产品和相关工具。
-
-以下为 macOS 手动安装步骤。
 
 ## [Homebrew](https://brew.sh/)
 macOS 常用的软件包管理工具，可安装其软件源提供的命令行工具和应用。
@@ -96,7 +81,7 @@ ffmpeg -version
 ```
 
 ### [Remotion](https://www.remotion.dev/)
-让 AI 用代码写动画视频的运营环境和依赖包。也可以让 AI 阅读 [[Remotion]] 帮你安装：
+让 AI 用代码写动画视频的运营环境和依赖包。
 
 ```shell
 npx create-video@latest
